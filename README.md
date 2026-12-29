@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| SocialCircle+ | `prediction.trajectory_forecast` | supervised | from_scratch, S budget | pass | 0.067 | 1 / 1 |
+| SocialCircle+ | `prediction.trajectory_forecast` | supervised | from_scratch, S budget | pass | 0.067 | 5 / 5 |
 
 ## Method
 
@@ -29,6 +29,12 @@ Value: skill = 1 - ADE / ADE of constant velocity (one prediction per agent; hig
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `tr_socialcircle` | 0.067 | 0.000 | 0.000 | 0.796 -> 0.459 | pass |
+| 778 | `tr_socialcircle_s778` | 0.057 | 0.000 | 0.000 | 0.801 -> 0.450 | pass |
+| 779 | `tr_socialcircle_s779` | 0.030 | 0.000 | 0.000 | 0.793 -> 0.443 | pass |
+| 780 | `tr_socialcircle_s780` | 0.046 | 0.000 | 0.000 | 0.804 -> 0.453 | pass |
+| 781 | `tr_socialcircle_s781` | 0.063 | 0.000 | 0.000 | 0.794 -> 0.444 | pass |
+
+All 5 finished seeds: mean 0.053, range 0.030 - 0.067 (failed runs included).
 
 ![training loss](curve.png)
 
