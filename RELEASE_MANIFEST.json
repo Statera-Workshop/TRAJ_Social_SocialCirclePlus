@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "tr_socialcircle_model.pth",
+      "run": "tr_socialcircle",
+      "sha256": "53e779b07e2ed0da01cc1450142b59b7797ceb9b52bfbdb0ae97b606878f3e60",
+      "mb": 0.2
+    }
+  ]
+}
